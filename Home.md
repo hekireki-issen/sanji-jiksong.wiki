@@ -126,36 +126,6 @@ Convention Commit 플러그인: 커밋 메시지 작성 시 규칙을 쉽게 따
 팀 프로젝트에서는 DDD(도메인 주도 설계)를 고려한 폴더 구조를 사용합니다.
 
 예시:
-
-pgsql
-복사
-└── src
-    ├── main
-    │   ├── java
-    │   │   └── com
-    │   │       └── example
-    │   │           └── demo
-    │   │               ├── DemoApplication.java
-    │   │               ├── coupon
-    │   │               │   ├── controller
-    │   │               │   ├── domain
-    │   │               │   ├── exception
-    │   │               │   ├── repository
-    │   │               │   └── service
-    │   │               ├── member
-    │   │               │   ├── controller
-    │   │               │   ├── domain
-    │   │               │   ├── exception
-    │   │               │   ├── repository
-    │   │               │   └── service
-    │   │               └── order
-    │   │                   ├── controller
-    │   │                   ├── domain
-    │   │                   ├── exception
-    │   │                   ├── repository
-    │   │                   └── service
-    │   └── resources
-    │       └── application.properties
-
+![image](https://github.com/user-attachments/assets/8db92e35-68db-40f4-8c8c-85cdf75b9b13)
 
 이 문서는 [푸르고 개발 블로그 - 깃 컨벤션 정리/모음](https://puleugo.tistory.com/165)을 기반으로 작성되었습니다.
